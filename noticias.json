@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-12-07T08:44:15.887Z",
+ "actualizado": "2026-12-07T22:16:44.719Z",
  "cifras": {
-  "arboles": 914273,
+  "arboles": 1077091,
   "mangles": 10000,
   "co2": 987414,
-  "familias": 895,
+  "familias": 940,
   "comunidades": 54,
   "paises": 3,
-  "fecha": "2026-11-09T09:00:00-05:00"
+  "fecha": "2026-12-07T22:16:44.719Z"
  },
  "noticias": [
   {
@@ -39,6 +39,14 @@
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQnpFZkZwdVotNFFPWTZHQnI5eWJBOXBDSWhSVnhMV2FOV0dZLWFUQmxoSmczSXJQMmF0dmhMTmtqclB0QTNRdERZVEg0Y3R4OTVMeV9OTkw5dEZrNklsQ2NILUVPZ0FRSkx0NEllR19VT3g1WUFGWi1KLXdrLVNtZjR0VmwySS14WG5DUHkxY1ktenRwSXdNbENyeHQxME0?oc=5",
    "fuente": "Minuto60",
    "fecha": "2026-11-28T02:48:55.000Z",
+   "lang": "es",
+   "tag": "sta"
+  },
+  {
+   "titulo": "Un ‘guardián’ de la calidad",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9VazE0ck9oc05SX0V1TlBPZEN0M3U1N0kxZ3hWVXZxWmZfNGlOYnowWmRKdmZmTkw1MTh3bDBNRWZRS05teTdNX3kzMVhhZDlsanR5S2lmSHRqaGtKSmd3aGxDRkppOGlaYmhrVXM2UGxxZWVPWURJMXY5WHY?oc=5",
+   "fuente": "Q'hubo Bucaramanga",
+   "fecha": "2026-11-27T22:10:04.000Z",
    "lang": "es",
    "tag": "sta"
   },
