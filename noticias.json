@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T10:34:14.098Z",
+ "actualizado": "2026-12-22T17:46:25.232Z",
  "cifras": {
   "arboles": 1077091,
   "mangles": 10000,
@@ -10,6 +10,14 @@
   "fecha": "2026-12-07T22:16:44.719Z"
  },
  "noticias": [
+  {
+   "titulo": "Corantioquia entregó 134 Sellos de Sostenibilidad en 2026 y alcanzó más de 500 reconocimientos",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNVGZubFhQaWk1bm5JQmhoOUM5WWxkRFBtQTZ5bVAyaTZMbVhmQWR1cXVYNjAyTmY2OW5PX1V0VE0zcTF3aGFFRm4zYzNuaU4za0VlRHpjQ0lKMkc2RkFBTDI1MlJEeVN3b2ZwTW8wd1hPTXM3R0lKTDlOQ0E4RmNLa1hYenR1TU1OV0xra0VmV0hYMTBOZlBqT1o4d3NvSDdJdFZjNUt3VTc5QS01VUtwNUNJUEc1Q1ZLWDJRU21wZEgyZkUwbkE?oc=5",
+   "fuente": "Corporación Autónoma Regional del Centro de Antioquia",
+   "fecha": "2026-12-22T17:22:59.000Z",
+   "lang": "es",
+   "tag": "ley"
+  },
   {
    "titulo": "Colombia: Masbosques cierra el año con presencia en más de 400 entes territoriales y alista la Ley del Árbol para 2026",
    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOWmJxZjZ2LUdnTnBSS2lONlRncUJ4cV9maVM2UmFTeG84QnRrVUFvall6R2dENEswN2JUZEFzY1BfMks3R0N4WTcwSWhZR055N2hGQXN4bDBJSjhGRFBzcktXYkZGRU4zYVRSMGlHWUUxc3BPY3dVZHlXMm9mdXFvdmdrdzVOckE3M0xwVFU4V3hSaVhQXzhybWl6TEFZRjBrUzVuOGdUM2xrOHU4dk9wM2xScS13WW1LdlNQRE1OZFp2V2paMXE1alRLNUprYmltS3ZUSzR3YV80QzZ2QmRZX1B2V0hFV0VoTl9yeA?oc=5",
@@ -1200,14 +1208,6 @@
    "fuente": "Revista PYM",
    "fecha": "2021-07-26T07:00:00.000Z",
    "lang": "es",
-   "tag": "sta"
-  },
-  {
-   "titulo": "Saving the Amazon rainforest – in 10 steps",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSkYzWG00U1V1a0dxd3Bnd3A5eXhnd1FoYVhkeGd2cThlNnhwV0hQSlE0aUZ3bDh0NDY5VUwzcEYwc2xMb2hmRmRZeWdNUnlFcVRyU2FxcFlnTUZEdFNnRXJ2TENGWlZnLW9fd01hU25ROGY5eUx2U2tDV25PMElPLWhaM0gwVzA1SzY0SEVCLWc5WFpDNXg4MWtDZDUxNjY2dUE?oc=5",
-   "fuente": "World Economic Forum",
-   "fecha": "2021-07-23T07:00:00.000Z",
-   "lang": "en",
    "tag": "sta"
   }
  ]
